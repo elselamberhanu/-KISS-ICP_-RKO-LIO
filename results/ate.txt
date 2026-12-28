@@ -1,0 +1,13 @@
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.455608
+      mean	0.188719
+    median	0.171879
+       min	0.007397
+      rmse	0.206904
+       sse	187.333879
+       std	0.084819
+
+Plot saved to /home/odometry/data/eval/ate_raw.png
+Plot saved to /home/odometry/data/eval/ate_map.png
